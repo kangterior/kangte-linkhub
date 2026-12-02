@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 정미년 내 띠 미리보기 · 여덟글자 사주</title>
+<style>
+:root{--inju:#9E2B25;--muk:#2B2622;--gold:#8A6D3B;--paper:#F7F2EA;--card:#fff;--line:#e7ddcb}
+@media (prefers-color-scheme:dark){:root{--paper:#1a1614;--card:#241f1b;--muk:#f0e9df;--line:#3a332c;--inju:#d5766f;--gold:#c9a765}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:var(--paper);color:var(--muk);display:flex;justify-content:center;padding:26px 16px 46px}
+.wrap{width:100%;max-width:440px}
+h1{font-size:21px;color:var(--inju);text-align:center;margin-bottom:4px}
+.tag{font-size:13px;color:var(--gold);text-align:center;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+input{width:100%;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--paper);color:var(--muk);font-family:inherit}
+button,.cta{display:block;width:100%;margin-top:12px;padding:13px 0;border:0;border-radius:12px;background:var(--inju);color:#fff;font-size:15px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer}
+.note{font-size:11.5px;color:var(--gold);line-height:1.6;margin-top:10px}
+.big{font-size:18px;font-weight:700;color:var(--inju);margin-bottom:10px}
+.item{border-top:1px dashed var(--line);padding:10px 0}
+.item b{display:block;font-size:15px;margin-bottom:3px}
+.item small{display:block;font-size:11.5px;color:var(--gold);margin-bottom:4px}
+.item p{font-size:14px;line-height:1.6}
+#res{display:none}
+</style>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1858295111843893');fbq('track','PageView');</script>
+</head><body><div class="wrap">
+<h1>2027 정미년, 내 띠는?</h1>
+<div class="tag">생년월일만 넣으면 바로 · 무료 미리보기</div>
+<div class="card">
+  <label for="b">양력 생년월일</label>
+  <input id="b" type="date" min="1930-01-01" max="2015-12-31" value="1985-06-15">
+  <button id="go" type="button">무료로 보기</button>
+  <div class="note">입력한 날짜는 이 화면에서만 계산하고 어디에도 보내지 않아요. 입춘(2월 4일 무렵) 전에 태어났으면 앞 해의 띠로 봅니다.</div>
+</div>
+<div class="card" id="res">
+  <div class="big" id="ttl"></div>
+  <div id="items"></div>
+  <div class="note">띠는 여덟 글자 중 한 글자일 뿐이에요. 같은 띠라도 태어난 달·날·시에 따라 한 해가 다르게 흘러요.</div>
+  <a class="cta" id="buy" href="주문폼.html">내 여덟 글자로 보는 2027 열두 달 리포트 · 29,800원</a>
+  <div class="note">PDF 리포트 · 사주 원국·오행 그래프·대운·열두 달 카드 · 재미로 보는 참고 자료예요(점술 결과를 보장하지 않아요).</div>
+</div>
+</div>
+<script>
+var 띠 = ["쥐","소","호랑이","토끼","용","뱀","말","양","원숭이","닭","개","돼지"];
+var 표 = {"쥐": [{"큰": "말 한 번 더 확인하는 해", "근거": "자미(子未) 원진", "말": "쥐띠. 쥐와 양은 서로 엇갈리기 쉬운 원진 관계예요. 중요한 약속은 글로 한 번 더 확인해 두면 좋아요."}, {"큰": "돈 흐름이 눈에 보이는 해", "근거": "수극화(水克火) · 재성(財星)의 해", "말": "쥐띠. 물이 불을 이기듯, 올해 불기운이 쥐띠에게는 재물 자리예요. 새는 돈부터 정리해 보세요."}], "소": [{"큰": "자리가 움직이는 해", "근거": "축미충(丑未沖)", "말": "소띠. 소와 양이 마주 보는 충이라, 자리와 환경이 움직이기 쉬워요. 이사나 이직은 미리 준비해 두면 좋아요."}, {"큰": "배움이 쌓이는 해", "근거": "화생토(火生土) · 정화가 축토를 데움", "말": "소띠. 불이 흙을 데워 주듯, 올해 기운이 소띠를 도와줘요. 자격증이나 공부를 시작하기 좋아요."}], "호랑이": [{"큰": "생각이 깊어지는 해", "근거": "인미(寅未) 귀문", "말": "호랑이띠. 느낌이 예민해지는 해예요. 생각이 많아지는 날엔 잠과 휴식부터 챙겨 주세요."}, {"큰": "솜씨를 보여 주는 해", "근거": "목생화(木生火) · 식상(食傷)의 해", "말": "호랑이띠. 나무가 불을 키우듯, 내 솜씨가 밖으로 피어나는 해예요. 만든 것을 보여 주기 좋아요."}, {"큰": "바깥에서 기회를 찾는 해", "근거": "인신사해(寅申巳亥) 역마 글자 · 인(寅)", "말": "호랑이띠. 안보다 밖에서 기회가 와요. 새로운 곳에 먼저 가 보세요."}], "토끼": [{"큰": "뿌리내리는 해", "근거": "해묘미(亥卯未) 삼합", "말": "토끼띠. 같은 삼합이라, 새로 시작한 일이 뿌리내리기 좋아요."}, {"큰": "말과 글이 통하는 해", "근거": "목생화(木生火) · 해묘미(亥卯未) 삼합", "말": "토끼띠. 내 기운이 불로 피어나는 해라, 말하고 쓰는 일이 잘 통해요. 발표나 글쓰기에 도전해 보세요."}, {"큰": "말 한마디가 통하는 해", "근거": "자오묘유(子午卯酉) 도화 글자 · 해묘미(亥卯未) 삼합", "말": "토끼띠. 부드러운 말투에 사람들이 끌려요. 새 모임을 시작하기 좋아요."}], "용": [{"큰": "바탕이 단단해지는 해", "근거": "화생토(火生土) · 정화가 진토를 데움", "말": "용띠. 불이 흙을 데워 주듯, 양의 해 기운이 용띠를 받쳐 줘요. 집이나 일의 기반을 다지기 좋아요."}, {"큰": "계약서가 든든해지는 해", "근거": "화생토(火生土) · 나를 돕는 인성(印星)", "말": "용띠. 나를 도와주는 기운이 들어오는 해라, 집이나 계약처럼 서류를 챙기기 좋아요."}], "뱀": [{"큰": "무대가 넓어지는 해", "근거": "사오미(巳午未) 방합 · 남쪽 불기운", "말": "뱀띠. 뱀과 말과 양은 남쪽 불기운으로 한데 모여요. 나를 드러내고 알리기 좋은 해예요."}, {"큰": "발이 넓어지는 해", "근거": "미년(未年)의 역마 · 사(巳)", "말": "뱀띠. 이번 해에는 움직이는 기운이 뱀띠에게 와요. 출장이나 여행에서 좋은 일이 생겨요."}, {"큰": "같이 하면 커지는 해", "근거": "같은 불 기운 · 비견(比肩)의 해", "말": "뱀띠. 이번 해와 같은 불 기운이라, 마음 맞는 사람이 곁에 모여요. 혼자보다 둘이 빨라요."}], "말": [{"큰": "손잡을 사람이 나타나는 해", "근거": "오미(午未) 육합", "말": "말띠. 양과 짝을 이루는 육합이라, 함께 갈 사람을 만나기 좋아요."}, {"큰": "눈에 띄는 해", "근거": "자오묘유(子午卯酉) 도화 글자 · 오미(午未) 육합", "말": "말띠. 양의 해와 손을 잡는 띠라 어디서든 눈에 띄어요. 사람 모이는 자리에 나가 보세요."}, {"큰": "동료와 손발이 맞는 해", "근거": "같은 불 기운 · 겁재(劫財)와 오미(午未) 합", "말": "말띠. 이번 해와 손을 잡는 자리예요. 함께 일할 사람을 넓혀 보세요."}], "양": [{"큰": "12년 만에 돌아온 내 해", "근거": "미미(未未) 본명년", "말": "양띠. 십이 년 만에 돌아온 내 해라, 묵은 것을 정리하고 새로 다지기 좋아요."}, {"큰": "내 해에 매듭을 짓는 해", "근거": "정미년(丁未年) 본띠 · 삼재의 끝 해", "말": "양띠. 내 해에 삼 년 흐름이 끝나요. 잘 마친 일부터 하나씩 챙겨 보세요."}], "원숭이": [{"큰": "다듬어 빛나는 해", "근거": "화극금(火克金) · 미신(未申) 같은 서남", "말": "원숭이띠. 불이 쇠를 녹여 그릇을 만들듯, 실력을 다듬기 좋은 해예요. 배움에 시간을 써 보세요."}, {"큰": "새 자리로 옮겨 가는 해", "근거": "인신사해(寅申巳亥) 역마 글자 · 신(申)", "말": "원숭이띠. 자리를 옮기는 기운이 있어요. 이사나 이직을 차분히 알아보기 좋아요."}, {"큰": "믿고 맡기는 일이 오는 해", "근거": "화극금(火克金) · 관성(官星)의 해", "말": "원숭이띠. 불이 쇠를 다듬듯, 나를 다듬는 자리가 찾아와요. 맡은 일을 끝까지 챙기면 이름이 나요."}], "닭": [{"큰": "실력을 다지는 해", "근거": "화극금(火克金) · 정화와 유금", "말": "닭띠. 불에 달군 쇠가 단단해지듯, 무리하기보다 기본기를 다지기 좋은 해예요."}, {"큰": "좋은 소개가 이어지는 해", "근거": "정화(丁火)의 천을귀인 · 유(酉)", "말": "닭띠. 올해 귀인 자리에 닭띠가 앉아요. 아는 사람의 소개를 가볍게 넘기지 마세요."}, {"큰": "멋을 알아봐 주는 해", "근거": "자오묘유(子午卯酉) 도화 글자 · 유(酉)", "말": "닭띠. 꾸민 만큼 알아봐 주는 해예요. 나를 보여 주는 일에 마음을 써 보세요."}], "개": [{"큰": "약속과 규칙을 다듬는 해", "근거": "술미형(戌未刑)", "말": "개띠. 개와 양은 형의 관계라, 약속과 규칙을 한 번 다듬기 좋은 해예요."}, {"큰": "도와줄 어른을 만나는 해", "근거": "화생토(火生土) · 정화가 술토를 데움", "말": "개띠. 불기운이 흙을 받쳐 줘서, 좋은 스승이나 선배를 만나기 좋아요."}], "돼지": [{"큰": "토끼·양과 한 팀이 되는 해", "근거": "해묘미(亥卯未) 삼합", "말": "돼지띠. 토끼, 양과 한 팀인 삼합이라, 인연이 일로 이어지기 좋은 해예요."}, {"큰": "사람 따라 기회가 오는 해", "근거": "수극화(水克火) · 해묘미(亥卯未) 삼합", "말": "돼지띠. 올해 불기운이 돼지띠에게도 재물 자리예요. 사람을 통해 좋은 기회가 오기 쉬워요."}, {"큰": "도와주는 손이 닿는 해", "근거": "정화(丁火)의 천을귀인 · 해(亥)", "말": "돼지띠. 올해 하늘 기운이 돼지띠를 귀하게 여겨요. 막힐 때 손 내밀어 주는 사람이 나타나요."}]};
+var from = new URLSearchParams(location.search).get('from') || 'sinnyeon';
+function 띠찾기(s){ var p=s.split('-').map(Number), y=p[0];
+  if (p[1]<2 || (p[1]==2 && p[2]<4)) y-=1;           // 입춘 전 = 앞 해(2월 4일 무렵 근사)
+  return 띠[((y-4)%12+12)%12]; }
+function esc(t){ return String(t).replace(/[&<>"]/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+document.getElementById('go').onclick = function(){
+  var v = document.getElementById('b').value; if(!v) return;
+  var d = 띠찾기(v), xs = 표[d] || [];
+  document.getElementById('ttl').textContent = d + '띠의 2027년';
+  document.getElementById('items').innerHTML = xs.map(function(x){
+    return '<div class="item"><b>'+esc(x['큰'])+'</b><small>'+esc(x['근거'])+'</small><p>'+esc(x['말'])+'</p></div>'; }).join('');
+  document.getElementById('res').style.display = 'block';
+  document.getElementById('buy').href = '주문폼.html?from=' + encodeURIComponent(from) + '&상품=신년2027';
+  if (window.fbq) fbq('track','ViewContent',{content_name:d+'띠'});
+  document.getElementById('res').scrollIntoView({behavior:'smooth'});
+};
+document.getElementById('buy').onclick = function(){ if (window.fbq) fbq('track','Lead'); };
+</script>
+</body></html>
