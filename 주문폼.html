@@ -79,6 +79,7 @@
         <label><input type="radio" name="cal" value="양력" checked><span>양력</span></label>
         <label><input type="radio" name="cal" value="음력"><span>음력</span></label>
       </div>
+      <div class="chk" id="leapbox" style="display:none"><input type="checkbox" id="leap"> 윤달이에요 (음력 생일이 윤달일 때만)</div>
 
       <label>생년월일 <span class="req">*필수</span></label>
       <input type="date" id="birth" min="1920-01-01" max="2025-12-31">
@@ -87,15 +88,15 @@
       <div class="row2">
         <div><input type="time" id="time" value="12:00"></div>
       </div>
-      <div class="chk"><input type="checkbox" id="notime"> 태어난 시간을 모름 (정오로 계산)</div>
+      <div class="chk"><input type="checkbox" id="notime"> 태어난 시간을 모름 (낮 12시로 두고 계산해요 · 시간 기둥은 참고로만 보세요)</div>
 
       <div class="privacy">
         🔒 입력하신 정보는 <b>서버에 저장·전송되지 않고</b>, 이 화면에서 '주문서 텍스트'로만 만들어집니다.
-        완성된 주문서를 <b>당근 채팅으로 직접 보내주시면</b> 접수됩니다. (개인정보 최소수집 · 리포트 발송 목적 외 미사용 · 처리 후 파기)
+        완성된 주문서를 <b>당근 채팅으로 직접 보내주시면</b> 접수됩니다. 리포트는 만세력으로 사주를 계산하고, 풀이 글은 AI(Anthropic Claude · 해외 서버)가 써서 사람이 확인한 뒤 보내 드려요. 이때 이름·생년월일·성별이 AI 서비스로 전달돼요. (개인정보 최소수집 · 리포트 발송 목적 외 미사용 · 처리 후 파기)
       </div>
 
       <label class="consent"><input type="checkbox" id="agree">
-        <span>위 안내를 확인했고, 사주 리포트 제작을 위해 입력 정보 활용에 동의합니다. <span class="req">*필수</span></span></label>
+        <span>위 안내를 확인했고, 사주 리포트 제작을 위해 입력 정보 활용(AI 풀이 작성을 위한 해외 전달 포함)에 동의합니다. <span class="req">*필수</span></span></label>
 
       <button type="submit" class="btn" id="submit" disabled>주문서 만들기</button>
       <div class="err" id="err"></div>
@@ -125,6 +126,10 @@
   });
   // 동의 체크 시에만 제출 활성화
   $('agree').addEventListener('change', function(){ $('submit').disabled = !this.checked; });
+  // 음력일 때만 윤달 칸(12-02 버스 c60800-106 · 주문접수 intake 가 「음력(윤달)」을 읽는다)
+  document.querySelectorAll('input[name=cal]').forEach(function(r){ r.addEventListener('change', function(){
+    var 음 = document.querySelector('input[name=cal]:checked').value === '음력';
+    $('leapbox').style.display = 음 ? 'flex' : 'none'; if (!음) $('leap').checked = false; }); });
 
   $('f').addEventListener('submit', function(e){
     e.preventDefault();
@@ -142,7 +147,7 @@
       '━━ 강테사주 주문서 ━━\n' +
       '이름: ' + name + '\n' +
       '성별: ' + g + '\n' +
-      '달력: ' + cal + '\n' +
+      '달력: ' + cal + ($('leap').checked ? '(윤달)' : '') + '\n' +
       '생년월일: ' + birth + '\n' +
       '태어난 시간: ' + timeLine + '\n' +
       '────────── #v1 src=' + from + '_form';
